@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm install *)",
+      "Bash(npx tsc *)",
+      "Bash(npx tsx *)",
+      "Bash(mkdir -p *)",
+      "Skill(update-config)",
+      "Skill(update-config:*)"
+    ]
+  }
+}
