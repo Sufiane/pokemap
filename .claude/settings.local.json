@@ -1,0 +1,20 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm install *)",
+      "Bash(npx tsx *)",
+      "Bash(npx tsc *)",
+      "Read(//Applications/Google Chrome.app/Contents/MacOS/**)",
+      "Read(//Applications/**)",
+      "Bash(grep -v \"{$\")",
+      "Bash(echo \"exit $?\")",
+      "Skill(update-config)",
+      "Skill(update-config:*)",
+      "Bash(chmod +x /Users/sufianesouissi/.claude/hooks/style-check.py)",
+      "Bash(python3 -c \"import sys; sys.exit\\(0\\)\")",
+      "Bash(python3 /Users/sufianesouissi/.claude/hooks/style-check.py)",
+      "Bash(python3 -c \"import json,sys; d=json.load\\(sys.stdin\\); print\\(d['systemMessage']\\)\")",
+      "Bash(awk 'NR==106 || NR==248 || NR==319 || NR==324 || NR==387 || NR==457 || NR==490 {print NR\": \"$0}' /Users/sufianesouissi/Development/pokemap/src/gmaps-flow.ts)"
+    ]
+  }
+}
