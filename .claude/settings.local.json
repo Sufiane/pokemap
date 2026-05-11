@@ -1,7 +1,0 @@
-{
-  "permissions": {
-    "allow": [
-      "Bash(python3 /Users/sufianesouissi/.claude/hooks/style-check.py)"
-    ]
-  }
-}
